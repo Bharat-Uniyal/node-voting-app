@@ -1,0 +1,41 @@
+voting app
+what?
+users can give vote to a set of candidates
+
+models?
+routes?
+
+
+functionality
+1. user sign in/sign up
+2. list of candidates
+3. vote only one time
+4. live vote counter
+5. sign up unique
+6. one admin that will maintain list of candidates but cant vote himself
+7. users can change password
+8. users can login with only aadhar card and password
+9. admin cant vote
+
+
+---------------------------------------------------------------------------
+routes 
+user authentication: 
+    /signup: post - creating a new user account
+    /login: post - log in to a user account
+
+voting:
+    /candidates: get - get list of candidates
+    /vote/:candidate_id: post - cast vote
+
+vote count:
+    /vote/counts: get - list of candidates sorted by their vote counts
+
+user profile:
+    /profile: get - get user information
+    /profile/password: put - change password
+
+admin candidate management:
+    /candidates: post - create new candidate
+    /candidates/:candidate_id: put - update an existing candidate
+    /candidates/:candidate_id: delete - delete an existing candidate
